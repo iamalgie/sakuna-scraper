@@ -7,6 +7,10 @@ __pycache__/
 venv/
 env/
 
+# Environment secrets
+.env
+*.env
+
 # Scrapy and local artifacts
 *.log
 *.tmp
