@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Scrapy and local artifacts
+*.log
+*.tmp
+
+# Local test output artifacts
+test_output*.json
+fb_scraper/test_output*.json
+fb_scraper/spiders/test_output*.json
